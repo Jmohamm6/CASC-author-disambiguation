@@ -1,0 +1,76 @@
+SET
+=== Database and grain checks ===
+        postgres_version        | name_locale 
+--------------------------------+-------------
+ 16.4 (Debian 16.4-1.pgdg120+2) | en_US.utf8
+(1 row)
+
+ researchers | articles | occurrences | researcher_article_pairs | journal_labels | researchers_with_direct_occurrence | projects | award_evidence_rows | occurrence_awards | paper_awards | researcher_awards 
+-------------+----------+-------------+--------------------------+----------------+------------------------------------+----------+---------------------+-------------------+--------------+-------------------
+        2505 |    32984 |       48236 |                    48236 |            168 |                               2490 |      364 |                4420 |              4414 |          903 |              3350
+(1 row)
+
+=== Identifier and affiliation coverage ===
+      namespace      | researcher_keys | identifier_strings 
+---------------------+-----------------+--------------------
+ openalex_id         |            1608 |               1608
+ orcid               |            1691 |               1691
+ scopus_id           |             217 |                217
+ semantic_scholar_id |             510 |                510
+(4 rows)
+
+ with_recorded_id | affiliation_only | neither_in_projection 
+------------------+------------------+-----------------------
+             2383 |              122 |                     0
+(1 row)
+
+      namespace      | ids_shared_across_researcher_keys | researcher_keys_with_multiple_ids 
+---------------------+-----------------------------------+-----------------------------------
+ openalex_id         |                                 0 |                                 0
+ orcid               |                                 0 |                                 0
+ scopus_id           |                                 0 |                                 0
+ semantic_scholar_id |                                 0 |                                 0
+(4 rows)
+
+=== Constructed failure: normalized-name clusters counted as researchers ===
+ misleading_name_count 
+-----------------------
+                  2470
+(1 row)
+
+ corrected_researcher_keys 
+---------------------------
+                      2490
+(1 row)
+
+ shared_name_keys | keys_with_name_variants | keys_without_name 
+------------------+-------------------------+-------------------
+               19 |                       0 |                 0
+(1 row)
+
+=== Secondary audit: joined rows are not distinct papers ===
+ misleading_joined_count 
+-------------------------
+                    4462
+(1 row)
+
+ direct_occurrences | funded_articles 
+--------------------+-----------------
+               4363 |             898
+(1 row)
+
+ matched_award_papers | award_papers_without_a_direct_flag 
+----------------------+------------------------------------
+                  886 |                                  0
+(1 row)
+
+ direct_occurrences_without_award | affected_articles 
+----------------------------------+-------------------
+                               48 |                12
+(1 row)
+
+          doi           | direct_occurrences | projects | joined_rows 
+------------------------+--------------------+----------+-------------
+ 10.1093/biosci/biaa002 |                 26 |        2 |          47
+(1 row)
+

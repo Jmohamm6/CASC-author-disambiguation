@@ -1,0 +1,50 @@
+{
+  "sources": {
+    "publication": {
+      "path": "datasets_embeddings/3_datasets_embedding_preparation/2_publication_dataset/publication_embedding_input.csv",
+      "sha256": "94a38a0a4dba4ec9be4cdb6d4a3fee538b7e04eac470f21367e3d01de424c4d7"
+    },
+    "occurrence": {
+      "path": "datasets_embeddings/3_datasets_embedding_preparation/2_publication_dataset/publication_occurrence_bridge.csv",
+      "sha256": "a467548af25439a2a5020fe3ca0224ced4e3d9591c10935b6db491da5d78a04f"
+    },
+    "publication_audit": {
+      "path": "datasets_embeddings/3_datasets_embedding_preparation/2_publication_dataset/publication_dataset_audit.json",
+      "sha256": "2e58669780397a4ed3715dad8242a9187d7408b7f08782c5b0c71350bc888fe9"
+    },
+    "identity": {
+      "path": "sciencebase_author_article_landscape/2_casc_author_article_landscape/outputs/1_latest_casc_publication_dataset/4_casc_author_article_landscape.csv",
+      "sha256": "67f6fe7b472e0198959b9e5a34e17369927aafe31abea1be121e299a770bc335"
+    },
+    "award": {
+      "path": "sciencebase_author_article_landscape/2_casc_author_article_landscape/outputs/1_latest_casc_publication_dataset/4_author_publication_project_bridge.csv",
+      "sha256": "e9f9c30ebf504b9d7446c94f8b07bc9c2ffc2eefb9223a14846afbd42b8de13d"
+    }
+  },
+  "final_review_hashes_excluding_utf8_bom": {
+    "publication": "d4c0713a69b8593569c42a5d69a346e977db0e77b9586f35d5bba48429c47f02",
+    "occurrence": "6af7b7364966ed4ae4358e6dca8c11b0f07d4c74b720a3140c4190c2998c97b8"
+  },
+  "input_projections": {
+    "authorship.csv": "e902f1ce875a0437e414ef39a4d3ea0bca3cb77f56052754908c5cd55212024b",
+    "award.csv": "8cdfff104d0c633b5496e3d36fbb6d3a13561748447b73b8d7c3404b297bcfad",
+    "award_evidence.csv": "1ee0044108582ca2cce399ccc9728e2cbf03223cd8ef75ff07818db6e67d5ea7",
+    "identifier.csv": "6ef73a3f799e67e60c69fd7b132e26039c38be4f076fb3f41a40c213e78be0db",
+    "publication.csv": "2cf36ee7ec24a1381546868667271988733c4807da610e14cf4cea65884a2106",
+    "researcher.csv": "dbfdf9368101a60b61b9e0848bba899de4521c6528cb62988a0e26d526e2abf5"
+  },
+  "counts": {
+    "publications": 32984,
+    "authorships": 48236,
+    "researcher_keys": 2505,
+    "identifier_observations": 91198,
+    "source_identity_rows": 48253,
+    "excluded_identity_rows": 17,
+    "source_occurrence_year_differs_from_publication": 2,
+    "source_award_evidence_rows": 4824,
+    "excluded_award_evidence_rows": 404,
+    "duplicate_award_evidence_rows": 0,
+    "retained_award_evidence_rows": 4420,
+    "projects_in_retained_evidence": 364
+  }
+}

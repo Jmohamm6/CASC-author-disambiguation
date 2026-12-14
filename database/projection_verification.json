@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checks": {
+    "researcher_keys": 2505,
+    "publication_dois": 32984,
+    "authorship_rows": 48236,
+    "keys_with_direct_occurrence": 2490,
+    "direct_occurrences": 4363,
+    "articles_with_direct_occurrence": 898,
+    "articles_with_no_direct_occurrence": 32086,
+    "joined_direct_rows": 4462,
+    "paper_award_links": 903,
+    "recorded_identifier": 2383,
+    "flagged_affiliation_only": 122
+  }
+}

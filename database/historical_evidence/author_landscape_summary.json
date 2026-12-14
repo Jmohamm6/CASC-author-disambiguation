@@ -1,0 +1,15 @@
+{
+  "created_at": "20260713_195208",
+  "publishers": 15,
+  "journals": 122,
+  "publications": 520398,
+  "author_occurrences": 2249718,
+  "provisional_author_identities": 875250,
+  "outputs": {
+    "publications_csv": "/Users/jmohamm6/Desktop/Journal CSVs/author_landscape/outputs/publications.csv",
+    "author_occurrences_csv": "/Users/jmohamm6/Desktop/Journal CSVs/author_landscape/outputs/author_occurrences.csv",
+    "author_identities_seed_csv": "/Users/jmohamm6/Desktop/Journal CSVs/author_landscape/outputs/author_identities_seed.csv",
+    "publisher_author_landscape_dir": "/Users/jmohamm6/Desktop/Journal CSVs/author_landscape/outputs/publisher_author_landscape",
+    "author_landscape_json": "/Users/jmohamm6/Desktop/Journal CSVs/author_landscape/outputs/author_landscape.json"
+  }
+}
