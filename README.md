@@ -1,6 +1,6 @@
 # CASC researcher identity audit
 
-`../report.txt` is the LaTeX report. This folder is a self-contained reproduction of the
+This folder is a self-contained reproduction of the
 course's constructed SQL failure and correction on the retained CASC publication
 landscape. The CSVs are a **local projection** of existing records, not a new
 author-disambiguation run or a replacement for the journal JSON and SQLite checkpoint.
